@@ -17,6 +17,8 @@ Present:  Jan Klaussner, Luke, Tiru Reddy, Ganesh Mallaya, Rich Salz, John Gray
 - Send adoption call email to working group - John - Done
 - Present the EAP-with-MTC proposal at the next meeting - Tiru
 - Prepare the EAP-TLS/MTC draft for internal review and begin circulation - Tiru
+- To MTC or Not to MTC section - Luke
+- Constrained devices section - Kris
 
 ## Next Meeting Focus
 
