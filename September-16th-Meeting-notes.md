@@ -9,6 +9,12 @@ Bob Moskowitz joined the meeting and describes 2 aviation based used cases:
 - John and Rich suggested bob write up the specific constraints and we could try and run the math to see if a limited Merkle Tree could work, but as Bob said, he is fighting against physics.  On the surface 200 bits looks just too small..  Even a small hash is still 128 bits which would be 1 level of a merkle tree.  At 250 bytes maybe a Merkle tree of 1024 could be used with 16 bytes hashes and 10 levels.  There would still need to be a way to distribute the signed tree heads with a different channel.
 - Rich and John agreed that fitting a post-quantum certificate into the approximately 200-bit ADS-B message was not realistic: EdDSA had already been reduced to about 1,200 bits, while a post-quantum certificate or key would be substantially larger. They identified obtaining more message bandwidth through another frequency or radio as the most feasible direction
 
+Next Meeting:  September 30th
+Proposed Agenda: 
+- EAP-TLS (Tiru)
+- Adoption call should be almost complete
+- Discussion Draft re-organization, and first spin-off drafts
+
 
 EAP-TLS Use case discussion
 - The group planned to reserve approximately 30 minutes at the next meeting for Tiru to explain the rationale and proposed mechanism in the EAP-TLS use case draft, potentially using slides, followed by a deeper technical discussion
