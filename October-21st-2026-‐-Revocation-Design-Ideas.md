@@ -6,7 +6,7 @@ A number of revocation approaches have been discussed
    - This likely would need to change working groups as an MTL based approached likely isn't in the plants charter
    - This approach does not use Transparency (and may be more applicable for private, non-MTC, non-browser based PKIs).
 - The CRL like approach within an MTC 
-   - Major idea was appending a classic CRL to the right-most leaf node of the Merkle Tree.   That could be used for revocation transparency.
+   - Major idea from Rich Salz was appending a classic CRL to the right-most leaf node of the Merkle Tree.   That could be used for revocation transparency.
    - Specification of how to lookup the tree would be required.
 - The hash chain idea from Rob Stradling (The core idea is a time-based hash chain created when the certificate is issued):
    1. At issuance, the CA generates a hash chain sized according to the certificate's validity period and the desired disclosure interval.
