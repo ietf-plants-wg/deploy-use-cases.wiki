@@ -1,3 +1,4 @@
+#### October 26th Revocation Discussion:  [[October 21st 2026 ‐ Revocation Design Ideas]]
 #### September 16th, 2026 Meeting Notes:   [[September-16th-Meeting-notes]]
 #### September 2nd, 2026 Meeting Notes: [[September-2nd-Meeting-Notes]] 
 #### August 19th, 2026 Meeting Notes: [[August 19th 2026 Meeting notes]] 
