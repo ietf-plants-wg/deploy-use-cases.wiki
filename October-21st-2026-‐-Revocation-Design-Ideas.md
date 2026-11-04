@@ -4,6 +4,7 @@ A number of revocation approaches have been discussed
    - The underlying Merkle Tree structure could be a ladder
    - Some more information here:  https://github.com/johngray-dev/draft-gray-plants-mtlrevocation   
    - This likely would need to change working groups as an MTL based approached likely isn't in the plants charter
+   - This approach does not use Transparency (and may be more applicable for private, non-MTC, non-browser based PKIs).
 - The CRL like approach within an MTC 
    - Major idea was appending a classic CRL to the right-most leaf node of the Merkle Tree.   That could be used for revocation transparency.
    - Specification of how to lookup the tree would be required.
