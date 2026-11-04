@@ -3,7 +3,7 @@ Proposed Agenda:
 - Review changes made for the IETF draft cutoff date
    - Draft changes
    - Landmark Draft (if published)
-   - Revocation Discussion
+   - Revocation Discussion summary 
 
 - Discuss Plants working group presentation(s)
    - Rich (Revocation discussions)
