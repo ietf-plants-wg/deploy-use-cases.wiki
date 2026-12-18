@@ -1,3 +1,4 @@
+#### December 15th meeting notes:  [[December 16th meeting notes]]
 #### November 25th Meeting Discussion:  [[Meeting Minutes  November 25th, 2026]]
 #### November 17th IETF 127 Presentation Slides [[IETF-127-Presentation-Slides]]
 #### October 26th Revocation Discussion:  [[October 21st 2026 ‐ Revocation Design Ideas]]
